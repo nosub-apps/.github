@@ -1,0 +1,66 @@
+name: Hata bildir / Report a bug
+description: Bir şey beklediğin gibi çalışmıyor / Something doesn't work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Türkçe ya da İngilizce yazabilirsin. **Bu sayfa herkese açık:** ekran görüntüsünde ve dosyalarda kişisel bilgi bırakma.
+        Write in Turkish or English. **This page is public:** remove personal information from screenshots and files.
+
+        Güvenlik açığı bildiriyorsan buraya yazma, **Security** sekmesini kullan. / For security issues, use the **Security** tab instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: Ne oldu? / What happened?
+      description: Ekranda hata mesajı varsa aynen yaz. / If there was an error message, copy it exactly.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Nasıl tekrarlanır? / How can we reproduce it?
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ne olmasını bekliyordun? / What did you expect?
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      multiple: true
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Android
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: İşletim sistemi sürümü / Operating system version
+      placeholder: Windows 11, macOS 15, Ubuntu 24.04, Android 15
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: Uygulama sürümü / App version
+      description: Ayarlar ekranında yazar. / Shown on the settings screen.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Eklemek istediklerin / Anything else?
+      description: Ekran görüntüsü, örnek dosya / Screenshots, sample files

@@ -1,0 +1,36 @@
+name: Çeviri düzelt / Fix a translation
+description: Yanlış, eksik ya da kulağa doğal gelmeyen metin / Text that is wrong, missing or sounds unnatural
+labels: ["translation"]
+body:
+  - type: dropdown
+    id: language
+    attributes:
+      label: Hangi dilde? / Which language?
+      options:
+        - Türkçe
+        - English
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Metin nerede geçiyor? / Where does the text appear?
+      placeholder: Ayarlar ekranı, ikinci satır / Settings screen, second row
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Şu anki metin / Current text
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Önerin / Your suggestion
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Neden daha iyi? / Why is it better?

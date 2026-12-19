@@ -1,0 +1,38 @@
+name: Özellik öner / Suggest a feature
+description: Bu uygulamada eksik bulduğun bir şey / Something this app is missing
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Yepyeni bir uygulama öneriyorsan [merkez](https://github.com/nosub-apps/merkez/issues/new/choose) reposuna yaz.
+        To propose a whole new app, use the [merkez](https://github.com/nosub-apps/merkez/issues/new/choose) repository.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Neyi yapamıyorsun? / What can't you do today?
+      description: Çözümü değil, yaşadığın sorunu anlat. / Describe the problem rather than the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Nasıl çalışmasını isterdin? / How would you like it to work?
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Şu an nasıl çözüyorsun? / How do you get around it now?
+      description: Kullandığın başka bir uygulama varsa adını yaz. / If you use another app for this, name it.
+  - type: dropdown
+    id: help
+    attributes:
+      label: Yapımında yardım etmek ister misin? / Would you like to help build it?
+      options:
+        - Hayır, yalnızca öneriyorum / No, just suggesting
+        - Kod yazabilirim / I can write code
+        - Test edebilirim / I can test it
+        - Çeviri yapabilirim / I can translate
+    validations:
+      required: true
