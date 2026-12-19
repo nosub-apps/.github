@@ -5,8 +5,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Yepyeni bir uygulama öneriyorsan [merkez](https://github.com/nosub-apps/merkez/issues/new/choose) reposuna yaz.
-        To propose a whole new app, use the [merkez](https://github.com/nosub-apps/merkez/issues/new/choose) repository.
+        Yepyeni bir uygulama öneriyorsan [roadmap](https://github.com/nosub-apps/roadmap/issues/new/choose) reposuna yaz.
+        To propose a whole new app, use the [roadmap](https://github.com/nosub-apps/roadmap/issues/new/choose) repository.
   - type: textarea
     id: problem
     attributes:

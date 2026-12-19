@@ -12,7 +12,7 @@ Bu repo, NoSub Apps altındaki bütün repoların ortak dosyalarını tutar. Bir
 | `.github/ISSUE_TEMPLATE/` | Hata, özellik ve çeviri formları |
 | `.github/PULL_REQUEST_TEMPLATE.md` | Pull request şablonu |
 
-Uygulamaların teknik kuralları burada değil, [merkez](https://github.com/nosub-apps/merkez) reposundadır.
+Uygulamaların teknik kuralları burada değil, [roadmap](https://github.com/nosub-apps/roadmap) reposundadır.
 
 ---
 

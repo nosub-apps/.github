@@ -31,9 +31,9 @@ Yayımlanan uygulamalar, reponun **Releases** bölümünden indirilir.
 
 ### Katıl
 
-- Eksikliğini çektiğin bir uygulama mı var? [Fikrini yaz](https://github.com/nosub-apps/merkez/issues/new/choose)
+- Eksikliğini çektiğin bir uygulama mı var? [Fikrini yaz](https://github.com/nosub-apps/roadmap/issues/new/choose)
 - Kod, çeviri ya da test ile katkı vermek istersen: [Katkı rehberi](https://github.com/nosub-apps/.github/blob/main/CONTRIBUTING.md)
-- Uygulamaların uyduğu kurallar: [Standartlar](https://github.com/nosub-apps/merkez/blob/main/STANDARTLAR.md)
+- Uygulamaların uyduğu kurallar: [Standartlar](https://github.com/nosub-apps/roadmap/blob/main/STANDARTLAR.md)
 
 ---
 
@@ -61,6 +61,6 @@ Once an app is out, you can download it from the **Releases** section of its rep
 
 ### Get involved
 
-- Is there an app you wish existed? [Share your idea](https://github.com/nosub-apps/merkez/issues/new/choose)
+- Is there an app you wish existed? [Share your idea](https://github.com/nosub-apps/roadmap/issues/new/choose)
 - Want to help with code, translation or testing? [Contributing guide](https://github.com/nosub-apps/.github/blob/main/CONTRIBUTING.en.md)
-- The rules every app follows: [Standards](https://github.com/nosub-apps/merkez/blob/main/STANDARTLAR.md) (Turkish)
+- The rules every app follows: [Standards](https://github.com/nosub-apps/roadmap/blob/main/STANDARTLAR.md) (Turkish)

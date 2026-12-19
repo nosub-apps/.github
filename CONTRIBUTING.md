@@ -11,7 +11,7 @@ Kod yazman şart değil. Hata bildirmek, çeviriyi düzeltmek ya da uygulamayı 
 | Hata bildirmek | İlgili uygulamanın reposunda **Issues → New issue → Hata bildir** |
 | Özellik önermek | Aynı yerde **Özellik öner** |
 | Çeviriyi düzeltmek | Aynı yerde **Çeviri düzelt**, ya da doğrudan pull request |
-| Yeni bir uygulama fikri | [merkez](https://github.com/nosub-apps/merkez/issues/new/choose) reposunda **Uygulama fikri** |
+| Yeni bir uygulama fikri | [roadmap](https://github.com/nosub-apps/roadmap/issues/new/choose) reposunda **Uygulama fikri** |
 | Güvenlik açığı bildirmek | Issue açma, [SECURITY.md](SECURITY.md) adımlarını izle |
 | Kod yazmak | Aşağıdaki adımlar |
 
@@ -27,7 +27,7 @@ Türkçe ya da İngilizce yazabilirsin.
 - Başka bir ürünün kodu, logosu, ikonu ya da arayüz tasarımı
 - GPLv3 ile uyumsuz lisanslı bağımlılık
 
-Tamamı: [STANDARTLAR.md](https://github.com/nosub-apps/merkez/blob/main/STANDARTLAR.md)
+Tamamı: [STANDARTLAR.md](https://github.com/nosub-apps/roadmap/blob/main/STANDARTLAR.md)
 
 ## Kod katkısı
 

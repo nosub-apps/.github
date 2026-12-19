@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Yeni uygulama fikri / New app idea
-    url: https://github.com/nosub-apps/merkez/issues/new/choose
+    url: https://github.com/nosub-apps/roadmap/issues/new/choose
     about: Henüz var olmayan bir uygulama için / For an app that doesn't exist yet
   - name: Katkı rehberi / Contributing guide
     url: https://github.com/nosub-apps/.github/blob/main/CONTRIBUTING.md

@@ -11,7 +11,7 @@ You don't have to write code. Reporting a bug, fixing a translation or trying an
 | Report a bug | In the app's repository: **Issues → New issue → Report a bug** |
 | Suggest a feature | Same place, **Suggest a feature** |
 | Fix a translation | Same place, **Fix a translation**, or open a pull request directly |
-| Propose a new app | **App idea** in the [merkez](https://github.com/nosub-apps/merkez/issues/new/choose) repository (*merkez* means "hub") |
+| Propose a new app | **App idea** in the [roadmap](https://github.com/nosub-apps/roadmap/issues/new/choose) repository |
 | Report a security issue | Don't open an issue; follow [SECURITY.md](SECURITY.md) |
 | Write code | Read on |
 
@@ -27,7 +27,7 @@ A contribution can't be accepted if it adds any of these, however well written i
 - Code, logos, icons or interface designs taken from another product
 - A dependency whose license is incompatible with GPLv3
 
-The full list is in [STANDARTLAR.md](https://github.com/nosub-apps/merkez/blob/main/STANDARTLAR.md) (Turkish).
+The full list is in [STANDARTLAR.md](https://github.com/nosub-apps/roadmap/blob/main/STANDARTLAR.md) (Turkish).
 
 ## Contributing code
 
