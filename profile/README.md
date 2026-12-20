@@ -25,7 +25,7 @@ Hedef platformlar Windows, macOS, Linux ve Android. Uygulamalar Türkçe ve İng
 
 | Uygulama | Ne işe yarar | Durum |
 |---|---|---|
-| PDF aracı | PDF birleştirme, bölme, sayfa sıralama, döndürme ve silme | Planlanıyor |
+| [Kesit](https://github.com/nosub-apps/kesit) | PDF birleştirme, bölme, sayfa sıralama, döndürme ve silme | [Yayında, indir](https://github.com/nosub-apps/kesit/releases/latest) |
 
 Yayımlanan uygulamalar, reponun **Releases** bölümünden indirilir.
 
@@ -55,7 +55,7 @@ Target platforms are Windows, macOS, Linux and Android. Apps ship in Turkish and
 
 | App | What it does | Status |
 |---|---|---|
-| PDF tool | Merge and split PDFs; reorder, rotate and delete pages | Planned |
+| [Kesit](https://github.com/nosub-apps/kesit/blob/main/README.en.md) | Merge and split PDFs; reorder, rotate and delete pages | [Out now, download](https://github.com/nosub-apps/kesit/releases/latest) |
 
 Once an app is out, you can download it from the **Releases** section of its repository.
 
